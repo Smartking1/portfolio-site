@@ -38,8 +38,8 @@ export type { Certification } from "./certifications";
 
 export const profile = {
   name: "Ibekwe Kingsley",
-  title: "AI Engineer",
-  subtitle: "AI Engineer | Applied AI Systems | Intelligent Agents",
+  title: "AI/ML Engineer",
+  subtitle: "AI Engineering | Machine Learning | AI Safety and Ethics",
   bio: `A knowledge-driven AI/ML Engineer and Python Developer with deep expertise in building applied AI systems, intelligent agents, and data-driven solutions. Passionate about leveraging machine learning, deep learning, and NLP to solve complex real-world problems across industries.`,
   email: "kingsleyibekwe.c@gmail.com",
   whatsapp: "https://wa.link/nd0qk2",

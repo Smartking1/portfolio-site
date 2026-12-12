@@ -72,21 +72,22 @@ const experience: Experience[] = [
     period: "May 2025 – Present",
     type: "Contract",
     description: [
-      "Implemented text-to-image generative models on cloud GPU infrastructure, supporting scalable image generation for internal animation teams.",
-      "Engineered machine learning–based sketch-cleaning pipelines that converted rough artist inputs into production-ready assets, reducing manual cleanup time by 30%.",
-      "Fine-tuned Stable Diffusion models using LoRA adapters, improving stylistic consistency and reducing prompt variance for company-specific visual IP",
+      "Built Nsibidi Studio, a production video-generation platform on Python and FastAPI with GCS streaming and PostgreSQL job state, integrating a third-party generation API with async job pipelines and real-time status tracking.",
+      "Built the video upscaling service that takes low-resolution animation renders up to 2K or 4K for delivery, so artists can work and render light and still ship at full quality. Benchmarked a diffusion model (SeedVR2 3B on H100/H200) against deterministic GLSL shaders (Anime4K on L4/T4) on cost against quality and moved production to the shader path, holding delivery quality on GPUs a fraction of the hourly cost.",
+      "Built the sketch-cleaning and colourisation pipeline that converts an artist’s rough pencil scan into flat-coloured production frames, replacing the manual clean-and-fill step and cutting cleanup time per frame by 30% across roughly 100 frames per episode. Error analysis isolated the one failing input class, hand-drawn lines left unclosed, and the fix was deterministic geometry (trapped-ball segmentation injected into model inference) rather than more training.",
+      "Operate both services on GCP Cloud Run, CPU orchestration alongside L4 GPU inference, with resilience to cold starts and long-running jobs. Tuned from production log analysis rather than assumption: baking model weights into the container image was the largest single latency win, and tiled processing at 1024px beat full-frame despite spare VRAM.",
     ],
   },
-  {
+    {
     role: "AI/ML Engineer",
     company: "Quantum Side Technologies",
     period: "Nov 2024 – Apr 2025",
     type: "Contract",
     description: [
-      "Performed data analysis and visualization to support business decisions.",
-      "Built predictive models for customer behavior and churn analysis.",
-      "Automated data pipelines using Python and SQL.",
-      "Presented findings and insights to senior leadership.",
+      "Developed AI-powered KYC (Know Your Customer) solutions that cut identity verification time by 60% through intelligent automation.",
+      "Designed and deployed an agentic chatbot for automated customer support and document verification, improving operational efficiency and customer experience.",
+      "Applied machine learning to fraud detection, identity verification, and risk assessment workflows.",
+      "Built and integrated voice AI agents for customer onboarding and support, reducing manual workload and improving response times.",
     ],
   },
   {
