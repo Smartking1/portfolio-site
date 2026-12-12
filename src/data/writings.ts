@@ -49,6 +49,14 @@ export interface Writing {
 // ─── YOUR ARTICLES (edit below) ──────────────────────────────
 
 const writings: Writing[] = [
+    {
+    title: "Evaluating AI Safety in a Customer Support Agent: A Practical Red-Teaming Framework",
+    excerpt:
+      "Red-teaming a LangGraph customer support agent with the UK AISI Inspect framework: 44 adversarial samples across 6 threat models, scored by programmatic gates plus an LLM judge, with two rounds of transcript-audited scorer correction.",
+    date: "2026",
+    link: "https://medium.com/machine-learning-mastery/evaluating-ai-safety-in-a-customer-support-agent-a-practical-red-teaming-framework-c8b0999591d0?sharedUserId=ibekwekingsley",
+    platform: "Medium",
+  },
   {
     title: "How to Scrape Millions of Tweets Using SNScraper",
     excerpt:

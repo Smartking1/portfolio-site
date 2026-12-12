@@ -45,6 +45,12 @@ export interface Certification {
 // ─── YOUR CERTIFICATIONS (edit below) ────────────────────────
 
 const certifications: Certification[] = [
+   {
+    name: "BlueDot Technical AI Safety Course",
+    issuer: "Bluedot Impact",
+    date: "2026",
+    credentialLink: "https://bluedot.org/certification?id=rechj5zHiS9eY8G4m",
+  },
   {
     name: "Microsoft Certified: Azure AI Fundamentals",
     issuer: "Microsoft",
@@ -69,6 +75,7 @@ const certifications: Certification[] = [
     date: "2022",
     credentialLink: "https://www.udemy.com/certificate/UC-b8d3a868-a150-4132-938c-19e8922a3e72/",
   },
+ 
  
 
   // ──────────────────────────────────────────────────────────

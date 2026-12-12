@@ -49,6 +49,13 @@ export interface Publication {
 // ─── YOUR PUBLICATIONS (edit below) ──────────────────────────
 
 const publications: Publication[] = [
+    {
+    title: "Token Mixer Placement Matters: A Systematic Encoder–Decoder Ablation Study of Mamba for Brain Tumour Segmentation on BraTS-Africa",
+    authors: "Abdulbasit Oyetunji, Olamide Lawal, Ibekwe Kingsley, Grace Alele, Joy Abiodun, Raymond Confidence",
+    venue: "MICCAI 2026 Workshop on Medical Image Computing in Resource-Constrained Settings (MIRASOL), Lecture Notes in Computer Science (Springer)",
+    year: "2026",
+    link: "https://openreview.net/forum?id=ltjKVeb4Ee",
+  },
   {
     title: "Electric Load Demand Forecasting for 2020–2030 Using Artificial Neural Networks",
     authors: "Ibekwe Kingsley et al.",
